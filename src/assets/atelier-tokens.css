@@ -1,0 +1,117 @@
+/* Hallmark · v2.0.0 · atelier (by request) · genre modern-minimal · job: sign up */
+/* critique: none · waive: none */
+
+@import url('https://api.fontshare.com/v2/css?f[]=sentient@300,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap');
+
+:root {
+  /* Atelier theme tokens */
+  --color-paper: oklch(94.5% 0.010 76);
+  --color-paper-2: oklch(91.8% 0.013 74);
+  --color-paper-3: oklch(88% 0.015 72);
+  --color-ink: oklch(19% 0.024 52);
+  --color-ink-2: oklch(31% 0.018 54);
+  --color-muted: oklch(47% 0.014 60);
+  --color-rule: oklch(81% 0.011 70);
+  --color-accent: oklch(41% 0.075 248);
+  --color-accent-ink: oklch(96% 0.008 76);
+  --color-focus: oklch(50% 0.095 248);
+  --color-card: oklch(97.6% 0.007 82);
+  --color-card-edge: oklch(86% 0.012 72);
+  --color-pencil: oklch(52% 0.010 62);
+  --card-lit: oklch(98.4% 0.006 84);
+  --card-shade: oklch(96.4% 0.008 78);
+  --lit: oklch(99.6% 0.004 85 / 0.9);
+  --stain-1: oklch(70% 0.075 14);
+  --stain-2: oklch(66% 0.055 132);
+  --stain-3: oklch(60% 0.080 58);
+  --stain-4: oklch(68% 0.045 206);
+
+  --font-display: "Sentient", Georgia, serif;
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-outlier: var(--font-body);
+
+  --radius-card: 0;
+  --radius-pill: 3px;
+  --rule-hair: 1px;
+  --rule-head: 1px;
+
+  --shadow-card: 0 0 0 1px oklch(30% 0.03 55 / 0.05), 0.5px 1px 1px oklch(30% 0.03 55 / 0.08), 3px 8px 14px -6px oklch(30% 0.03 55 / 0.14), 14px 36px 64px -28px oklch(30% 0.03 55 / 0.3);
+  --shadow-sheet: 1px 2px 0 oklch(30% 0.03 55 / 0.07), 10px 18px 36px -14px oklch(30% 0.03 55 / 0.32);
+
+  --tracking-display: -0.018em;
+  --tracking-statement: -0.022em;
+  --display-weight: 300;
+  --statement-weight: 300;
+  --serif-small: 400;
+
+  /* Spacing scale */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3.5rem;
+  --text-6xl: 5rem;
+
+  /* Container */
+  --container-max: 72rem;
+  --container-padding: var(--space-xl);
+
+  /* Motion */
+  --dur-micro: 100ms;
+  --dur-short: 200ms;
+  --dur-long: 500ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Air texture */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.005' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --fibre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.015' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: oklch(16% 0.012 70);
+    --color-paper-2: oklch(13% 0.010 68);
+    --color-paper-3: oklch(10% 0.008 66);
+    --color-ink: oklch(96% 0.008 76);
+    --color-ink-2: oklch(85% 0.010 74);
+    --color-muted: oklch(65% 0.012 68);
+    --color-rule: oklch(25% 0.010 64);
+    --color-accent: oklch(55% 0.085 250);
+    --color-accent-ink: oklch(16% 0.010 70);
+    --color-focus: oklch(65% 0.10 250);
+    --color-card: oklch(20% 0.008 72);
+    --color-card-edge: oklch(30% 0.012 68);
+    --card-lit: oklch(24% 0.006 76);
+    --card-shade: oklch(18% 0.008 70);
+    --lit: oklch(28% 0.004 78 / 0.9);
+    --shadow-card: 0 0 0 1px oklch(90% 0.02 80 / 0.05), 0.5px 1px 1px oklch(90% 0.02 80 / 0.08), 3px 8px 14px -6px oklch(90% 0.02 80 / 0.14), 14px 36px 64px -28px oklch(90% 0.02 80 / 0.3);
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
